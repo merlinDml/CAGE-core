@@ -1,0 +1,53 @@
+{
+  "StreamSpot": {
+    "embedding_dimension": 256,
+    "gnn_layers": 4,
+    "remask_views": 3,
+    "latent_remask_ratio": 0.30,
+    "multiview_loss_weight": 0.20,
+    "upstream_context_loss_weight": 0.05,
+    "upstream_dependency_hops": 2,
+    "node_mask_ratios": {
+      "process": 0.25,
+      "file": 0.40,
+      "network": 0.50,
+      "session": 0.30,
+      "other": 0.40
+    },
+    "knn_neighbors": 2
+  },
+  "Unicorn_Wget": {
+    "embedding_dimension": 256,
+    "gnn_layers": 4,
+    "remask_views": 3,
+    "latent_remask_ratio": 0.30,
+    "multiview_loss_weight": 0.20,
+    "upstream_context_loss_weight": 0.05,
+    "upstream_dependency_hops": 2,
+    "node_mask_ratios": {
+      "process": 0.25,
+      "file": 0.40,
+      "network": 0.50,
+      "session": 0.30,
+      "other": 0.40
+    },
+    "knn_neighbors": 2
+  },
+  "DARPA_E3_CADETS": {
+    "embedding_dimension": 256,
+    "gnn_layers": 4,
+    "remask_views": 3,
+    "latent_remask_ratio": 0.30,
+    "multiview_loss_weight": 0.20,
+    "upstream_context_loss_weight": 0.10,
+    "upstream_dependency_hops": 2,
+    "node_mask_ratios": {
+      "process": 0.35,
+      "file": 0.45,
+      "network": 0.55,
+      "session": 0.30,
+      "other": 0.40
+    },
+    "knn_neighbors": 200
+  }
+}
